@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apostles Spotlights</title>
+    <style>
+        body {
+            background: #E8ECED;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            justify-content: center;
+            padding: 50px;
+            box-sizing: border-box;
+        }
+
+        .card {
+            background-image: url(images/christus.webp);
+            background-size: cover;
+            background-position: center;
+            border: 10px solid black;
+            border-radius: 25px;
+            max-width: 700px;
+            width: 100%;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        h1 {
+            color: white;
+            font-size: 3.5em;
+            margin-top: 20px;
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            color: white;
+            font-size: 2.2em;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        .presidency {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            padding: 20px;
+            justify-items: center;
+            align-items: center;
+        }
+
+        .quorum {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            padding: 20px;
+            justify-items: center;
+            align-items: center;
+        }
+
+        .presidency img {
+            width: 130px;
+            height: 130px;
+        }
+
+        .quorum img {
+            width: 105px;
+            height: 105px;
+        }
+
+        img {
+            border-radius: 50%;
+            border: 10px solid white;
+            object-fit: cover;
+        }
+
+        img:hover {
+            border-color: #FFD700;
+            transform: scale(1.1);
+            transition: transform 0.3s ease, border-color 0.3s ease
+        }
+
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1> First Presidency</h1>
+        <section class="presidency">
+            <img src="images/eyring.webp" alt="Henry B. Eyring">
+            <img src="images/oaks.webp" alt="Dallin H. Oaks">
+            <img src="images/uchtdorf.webp" alt="Dieter F. Uchtdorf">
+        </section>
+
+        <h2> Quorum of the Twelve Apostles</h2>
+        <section class="quorum">
+            <img src="images/bednar.webp" alt="Bednar">
+            <img src="images/cook.webp" alt="Cook">
+            <img src="images/christofferson.webp" alt="Christofferson">
+            <img src="images/anderson.webp" alt="Anderson">
+            
+            <img src="images/rasband.webp" alt="Rasband">
+            <img src="images/stevenson.webp" alt="Stevenson">
+            <img src="images/renlund.webp" alt="Renlund">
+            <img src="images/gong.webp" alt="Gong">
+            
+            <img src="images/soares.webp" alt="Soares">
+            <img src="images/causse.webp" alt="Caussé">
+            <img src="images/kearon.webp" alt="Kearon">
+            <img src="images/gilbert.webp" alt="Gilbert">
+        </section>
+    </div>
+</body>
+</html>

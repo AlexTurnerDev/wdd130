@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Feed Sign Up</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: rgb(120, 96, 64);
+            padding: 20px 0;
+        }
+
+        #formContainer {
+            background: #ffffff;
+            width: 500px;
+            margin: 50px auto;
+            border-radius: 40px;
+            border: 10px solid rgb(0, 0, 122);
+            position: relative;
+            overflow: hidden;
+            background-clip: padding-box;
+        }
+
+        .hero {
+            position: relative;
+            width: 100%;
+        }
+
+        .hero img {
+            width: 100%;
+            display: block;
+        }
+
+        .hero-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            text-align: center;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9);
+        }
+
+        h1 {
+            margin-bottom: 10px;    
+            color: white;
+            font-size: 32px;
+            font-weight: bold;
+            line-height: 1;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9);
+        }
+
+        h3 {
+            margin-top: 20px;
+            text-align: center;
+            color: black;
+            font-size: 22x;
+            font-weight: bold;
+        }
+
+
+        #closeBtn {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: transparent;
+            border: none;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        #myForm {
+            display: grid;
+            grid-template-columns: max-content 1fr;
+            gap: 10px;
+            padding: 20px;
+            align-items: center;
+        }
+
+        #myForm label {
+            font-size: 18px;
+            color: black;
+            font-weight: bold;
+        }
+
+        #myForm input[type="text"],
+        #myForm input[type="password"],
+        #myForm input[type="email"] {
+            width: 60%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            margin-left: 140px;
+        }
+
+        .gender-row {
+            grid-column: 1 / span 2;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        .gender-options {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-left: 167px;
+        }
+
+        .gender-options input, .gender-options label {
+            cursor: pointer;
+        }
+
+        section {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            justify-content: center;
+            grid-column: 1 / span 2;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        .submit-container {
+            grid-column: 1 / span 2;
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        button[type="submit"] {
+            padding: 10px 20px;
+            background-color: rgb(0, 0, 122);
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 20px;
+        }
+
+        button[type="submit"]:hover {
+            background-color: rgb(0, 0, 200);
+        }
+
+        .books {
+            display: flex;
+            justify-content: space-between;
+            gap: 4px;
+            margin-top: 20px;
+            width: 100%;
+        }
+
+        .books img {
+            width: 20%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        #output {
+            width: 500px;
+            margin: 20px auto;
+            color:white;
+        }
+    </style>
+
+
+
+
+</head>
+
+<body>
+    <div id="formContainer">
+
+        <div class="hero">
+            <img src="images\jesus_feeds_5000.jpeg" alt="Jesus Feeds 5000" width="100%">
+            <div class="hero-text">
+                <h1>Daily Feed</h1>
+                <h1>Scripture a Day</h1>
+            </div>
+        </div>
+
+        <h3>Sign Up for Daily Scripture Feed</h3>
+        <form id="myForm">
+            <button type="button" id="closeBtn">X</button>
+            <label for="username">User Name:</label>
+            <input type="text" id="username" name="username" required>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <div class="gender-row">
+                <label>Gender:</label>
+                <div class="gender-options">
+                    <input type="radio" id="male" name="gender" value="male" required>
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female" required>
+                    <label for="female">Female</label>
+                </div>
+            </div>
+
+            <section>
+                <input type="checkbox" id="newsletter" name="newsletter">
+                <label for="newsletter">Subscribe to newsletter</label>
+            </section>
+
+            <section>
+                <input type="checkbox" id="conditions" name="conditions" required>
+                <label for="conditions">I acknowledge the terms and conditions</label>
+            </section>
+
+            <section>
+                <button type="submit">Submit</button>
+            </section>
+        </form>
+
+        <div class="books">
+            <img src="images\old_testament.webp" alt="Old Testament">
+            <img src="images\new_testament.webp" alt="New Testament">
+            <img src="images\book_of_mormon.webp" alt="Book of Mormon">
+            <img src="images\doctrine_and_covenants.webp" alt="Doctrine and Covenants">
+            <img src="images\pearl_of_great_price.webp" alt="Pearl of Great Price">
+        </div>
+    </div>
+
+    
+
+    <div id="output"></div>
+
+    <script>
+        // Here is some Javascript to start looking forward to wdd131
+        document.getElementById("closeBtn").addEventListener("click", function () {
+            document.getElementById("formContainer").style.display = "none";
+         });
+        const form = document.getElementById('myForm');
+        const output = document.getElementById('output');
+
+        form.addEventListener('submit', function (event) {
+            event.preventDefault(); // Stop form from actually submitting
+
+            const formData = new FormData(form);
+            const entries = [];
+
+            for (const [key, value] of formData.entries()) {
+                if (key == "password") {
+                    entries.push(`<strong>${key}</strong>: ${value} (you should probably encrypt the password)`);
+                } else {
+                    entries.push(`<strong>${key}</strong>: ${value}`);
+                }
+            }
+
+            output.innerHTML = `
+            <br>  
+            <h3>Here is the data that would be sent to the server:</h3>
+            <ul>
+                ${entries.map(item => `<li>${item}</li>`).join('')}
+            </ul>
+            `;
+                });
+    </script>
+
+</body>
+
+</html>
